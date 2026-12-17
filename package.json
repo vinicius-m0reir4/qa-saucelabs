@@ -1,0 +1,15 @@
+{
+  "name": "qa-saucelabs",
+  "version": "1.0.0",
+  "description": "Testes automatizados do site saucelabs.com (Cucumber + Playwright)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@cucumber/pretty-formatter": "^4.3.0",
+    "playwright": "^1.63.0"
+  }
+}
